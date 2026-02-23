@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Physics Masterclass: Heat Energy Infographic</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <!-- Palette: Energetic & Playful -->
+    <!-- Primary: Indigo-900 (#312e81), Accent: Orange-500 (#f97316), Background: Slate-50 (#f8fafc) -->
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc;
+            color: #1e293b;
+        }
+
+        /* Chart Container Styling - Mandatory Requirements */
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px; /* Constraint for large screens */
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px; /* Base height */
+            max-height: 400px;
+        }
+
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 350px;
+            }
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Hero Section -->
+    <header class="bg-indigo-900 text-white py-12 px-4 shadow-xl">
+        <div class="max-w-6xl mx-auto text-center">
+            <div class="inline-block p-2 bg-orange-500 rounded-full mb-4 animate-bounce">
+                <span class="text-2xl">🔥</span>
+            </div>
+            <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight mb-4">
+                Physics Masterclass: <span class="text-orange-400">Heat Energy</span>
+            </h1>
+            <p class="text-lg md:text-xl text-indigo-200 max-w-2xl mx-auto">
+                A comprehensive visual guide for SS3 Students. From molecular motion to the anomalous expansion of water.
+            </p>
+        </div>
+    </header>
+
+    <!-- Main Content Grid -->
+    <main class="max-w-6xl mx-auto px-4 py-12 grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
+
+        <!-- SECTION 1: HEAT VS TEMPERATURE -->
+        <section class="md:col-span-2 bg-white rounded-2xl shadow-lg overflow-hidden border-t-4 border-orange-500">
+            <div class="p-8">
+                <h2 class="text-3xl font-bold text-indigo-900 mb-6 flex items-center">
+                    <span class="mr-3 text-4xl">1.</span> Heat vs. Temperature
+                </h2>
+                <p class="text-gray-600 mb-8 text-lg">
+                    In physics, these two terms are often confused but represent distinct concepts. 
+                    <strong>Heat</strong> is the total internal energy in transit, while <strong>Temperature</strong> is the average kinetic energy of molecules.
+                </p>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Heat Card -->
+                    <div class="bg-orange-50 rounded-xl p-6 border border-orange-100 flex flex-col items-center text-center">
+                        <div class="text-5xl mb-4">⚡</div>
+                        <h3 class="text-2xl font-bold text-orange-600 mb-2">Heat (Q)</h3>
+                        <p class="text-sm text-gray-500 uppercase tracking-wide font-semibold mb-4">Total Energy</p>
+                        <div class="text-4xl font-extrabold text-gray-800 mb-2">Joules (J)</div>
+                        <p class="text-gray-600">Flows from Hot to Cold. Measured with a Calorimeter.</p>
+                    </div>
+
+                    <!-- Temperature Card -->
+                    <div class="bg-indigo-50 rounded-xl p-6 border border-indigo-100 flex flex-col items-center text-center">
+                        <div class="text-5xl mb-4">🌡️</div>
+                        <h3 class="text-2xl font-bold text-indigo-600 mb-2">Temperature (T)</h3>
+                        <p class="text-sm text-gray-500 uppercase tracking-wide font-semibold mb-4">Average Kinetic Energy</p>
+                        <div class="text-4xl font-extrabold text-gray-800 mb-2">Kelvin (K)</div>
+                        <p class="text-gray-600">Degree of Hotness. Measured with a Thermometer.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: THERMOMETERS -->
+        <section class="md:col-span-1 bg-white rounded-2xl shadow-lg p-8">
+            <h2 class="text-2xl font-bold text-indigo-900 mb-4 flex items-center">
+                <span class="bg-indigo-100 text-indigo-700 rounded-full w-10 h-10 flex items-center justify-center mr-3 text-sm">2</span>
+                Thermometers & Properties
+            </h2>
+            <p class="text-gray-600 mb-6 text-sm">
+                Thermometers rely on physical properties that change linearly with temperature.
+            </p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse">
+                    <thead>
+                        <tr class="text-xs font-semibold tracking-wide text-gray-500 uppercase border-b border-gray-200 bg-gray-50">
+                            <th class="px-4 py-3">Type</th>
+                            <th class="px-4 py-3">Property</th>
+                        </tr>
+                    </thead>
+                    <tbody class="bg-white divide-y divide-gray-100 text-sm">
+                        <tr class="hover:bg-gray-50">
+                            <td class="px-4 py-3 font-medium text-indigo-900">Liquid-in-glass</td>
+                            <td class="px-4 py-3 text-gray-600">Volume of Liquid</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="px-4 py-3 font-medium text-indigo-900">Gas Thermometer</td>
+                            <td class="px-4 py-3 text-gray-600">Gas Pressure</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="px-4 py-3 font-medium text-indigo-900">Resistance</td>
+                            <td class="px-4 py-3 text-gray-600">Electrical Resistance</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="px-4 py-3 font-medium text-indigo-900">Thermocouple</td>
+                            <td class="px-4 py-3 text-gray-600">Electromotive Force</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="mt-6 bg-indigo-50 p-4 rounded-lg">
+                <h4 class="font-bold text-indigo-800 text-sm mb-2">Conversion Formula</h4>
+                <p class="font-mono text-center text-indigo-600 text-lg">T(K) = θ(°C) + 273.15</p>
+            </div>
+        </section>
+
+        <!-- SECTION 3: EXPANSIVITY -->
+        <section class="md:col-span-1 bg-white rounded-2xl shadow-lg p-8">
+            <h2 class="text-2xl font-bold text-indigo-900 mb-4 flex items-center">
+                <span class="bg-indigo-100 text-indigo-700 rounded-full w-10 h-10 flex items-center justify-center mr-3 text-sm">3</span>
+                Expansivity Ratios
+            </h2>
+            <p class="text-gray-600 mb-6 text-sm">
+                Most substances expand when heated. The relationship between Linear ($\alpha$), Area ($\beta$), and Volume ($\gamma$) expansivity is constant: <strong>1 : 2 : 3</strong>.
+            </p>
+            
+            <!-- CHART: Expansivity -->
+            <div class="chart-container">
+                <canvas id="expansivityChart"></canvas>
+            </div>
+            <p class="text-xs text-center text-gray-500 mt-2">Comparison of expansion coefficients for a hypothetical material.</p>
+        </section>
+
+        <!-- SECTION 4: HEAT TRANSFER -->
+        <section class="md:col-span-2 bg-indigo-900 text-white rounded-2xl shadow-lg p-8 relative overflow-hidden">
+            <div class="absolute top-0 right-0 -mt-10 -mr-10 w-40 h-40 bg-orange-500 rounded-full opacity-20 blur-3xl"></div>
+            
+            <h2 class="text-3xl font-bold mb-8 text-center">How Heat Moves</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Conduction -->
+                <div class="bg-indigo-800 bg-opacity-50 p-6 rounded-xl border border-indigo-700 backdrop-blur-sm hover:transform hover:-translate-y-1 transition duration-300">
+                    <div class="text-4xl mb-4 text-center">🥄</div>
+                    <h3 class="text-xl font-bold text-orange-400 mb-2 text-center">Conduction</h3>
+                    <p class="text-indigo-100 text-sm leading-relaxed text-center">
+                        Transfer through <strong>solids</strong> via molecular vibration and free electrons. Think of a metal spoon in hot soup.
+                    </p>
+                </div>
+
+                <!-- Convection -->
+                <div class="bg-indigo-800 bg-opacity-50 p-6 rounded-xl border border-indigo-700 backdrop-blur-sm hover:transform hover:-translate-y-1 transition duration-300">
+                    <div class="text-4xl mb-4 text-center">🍲</div>
+                    <h3 class="text-xl font-bold text-orange-400 mb-2 text-center">Convection</h3>
+                    <p class="text-indigo-100 text-sm leading-relaxed text-center">
+                        Transfer in <strong>fluids</strong> (liquids/gases) by movement of particles. Hot fluid rises, cold sinks.
+                    </p>
+                </div>
+
+                <!-- Radiation -->
+                <div class="bg-indigo-800 bg-opacity-50 p-6 rounded-xl border border-indigo-700 backdrop-blur-sm hover:transform hover:-translate-y-1 transition duration-300">
+                    <div class="text-4xl mb-4 text-center">☀️</div>
+                    <h3 class="text-xl font-bold text-orange-400 mb-2 text-center">Radiation</h3>
+                    <p class="text-indigo-100 text-sm leading-relaxed text-center">
+                        Transfer through <strong>vacuum</strong> via electromagnetic waves. No medium required. Speed of light.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 5: ANOMALOUS EXPANSION -->
+        <section class="md:col-span-1 bg-white rounded-2xl shadow-lg p-8">
+            <h2 class="text-2xl font-bold text-indigo-900 mb-4 flex items-center">
+                <span class="bg-indigo-100 text-indigo-700 rounded-full w-10 h-10 flex items-center justify-center mr-3 text-sm">4</span>
+                Anomalous Water (0-4°C)
+            </h2>
+            <p class="text-gray-600 mb-6 text-sm">
+                Unlike most substances, water <strong>contracts</strong> when heated from 0°C to 4°C. It reaches <strong>maximum density</strong> at exactly 4°C. This allows ice to float, insulating aquatic life below.
+            </p>
+            
+            <!-- CHART: Anomalous Expansion -->
+            <div class="chart-container">
+                <canvas id="anomalousChart"></canvas>
+            </div>
+            <div class="mt-4 p-3 bg-blue-50 border-l-4 border-blue-500 rounded text-xs text-blue-800">
+                <strong>Key Insight:</strong> Notice the peak at 4°C. This is why the bottom of a frozen lake is always 4°C.
+            </div>
+        </section>
+
+        <!-- SECTION 6: SPECIFIC HEAT CAPACITY -->
+        <section class="md:col-span-1 bg-white rounded-2xl shadow-lg p-8">
+            <h2 class="text-2xl font-bold text-indigo-900 mb-4 flex items-center">
+                <span class="bg-indigo-100 text-indigo-700 rounded-full w-10 h-10 flex items-center justify-center mr-3 text-sm">5</span>
+                Specific Heat Capacity (c)
+            </h2>
+            <p class="text-gray-600 mb-6 text-sm">
+                The energy required to raise 1kg of a substance by 1K. Water has a very high 'c', making it an excellent coolant for engines.
+            </p>
+            
+            <!-- CHART: Specific Heat -->
+            <div class="chart-container">
+                <canvas id="shcChart"></canvas>
+            </div>
+            <div class="mt-4 p-3 bg-orange-50 border-l-4 border-orange-500 rounded text-xs text-orange-800">
+                <strong>Comparison:</strong> Water requires ~10x more energy to heat up than Iron!
+            </div>
+        </section>
+
+        <!-- SECTION 7: PHASE CHANGES & LATENT HEAT -->
+        <section class="md:col-span-2 bg-white rounded-2xl shadow-lg p-8 mb-12">
+            <h2 class="text-2xl font-bold text-indigo-900 mb-4 flex items-center">
+                <span class="bg-indigo-100 text-indigo-700 rounded-full w-10 h-10 flex items-center justify-center mr-3 text-sm">6</span>
+                Change of State: The Heating Curve
+            </h2>
+            <p class="text-gray-600 mb-6">
+                When a substance changes state (Solid to Liquid, Liquid to Gas), heat is absorbed without a temperature rise. This "hidden" energy is called <strong>Latent Heat</strong> ($Q = mL$).
+            </p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="md:col-span-2">
+                    <!-- CHART: Heating Curve -->
+                    <div class="chart-container">
+                        <canvas id="heatingCurveChart"></canvas>
+                    </div>
+                </div>
+                <div class="flex flex-col justify-center space-y-4">
+                    <div class="p-4 bg-gray-50 rounded-lg border-l-4 border-cyan-500">
+                        <h4 class="font-bold text-cyan-700">A. Melting (Fusion)</h4>
+                        <p class="text-xs text-gray-600">Ice turns to Water at 0°C. Temperature stays constant. Latent Heat of Fusion ($L_f$).</p>
+                    </div>
+                    <div class="p-4 bg-gray-50 rounded-lg border-l-4 border-red-500">
+                        <h4 class="font-bold text-red-700">B. Boiling (Vaporization)</h4>
+                        <p class="text-xs text-gray-600">Water turns to Steam at 100°C. Temperature stays constant. Latent Heat of Vaporization ($L_v$).</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-gray-400 py-8 text-center border-t border-gray-700">
+        <p class="mb-2">© 2023 Physics Masterclass Series | SS3 Curriculum</p>
+        <p class="text-xs">Visualized with Chart.js & Tailwind CSS</p>
+    </footer>
+
+    <!-- JavaScript Logic -->
+    <script>
+        // --- UTILITY: Label Wrapping Logic (16 char limit) ---
+        function wrapLabel(str) {
+            const maxLen = 16;
+            if (str.length <= maxLen) return str;
+            
+            const words = str.split(' ');
+            const lines = [];
+            let currentLine = words[0];
+
+            for (let i = 1; i < words.length; i++) {
+                if (currentLine.length + 1 + words[i].length <= maxLen) {
+                    currentLine += ' ' + words[i];
+                } else {
+                    lines.push(currentLine);
+                    currentLine = words[i];
+                }
+            }
+            lines.push(currentLine);
+            return lines;
+        }
+
+        // --- GLOBAL CHART CONFIG ---
+        Chart.defaults.font.family = "'Inter', sans-serif";
+        Chart.defaults.color = '#475569';
+        
+        // Tooltip Callback Implementation (Mandatory)
+        const tooltipConfig = {
+            callbacks: {
+                title: function(tooltipItems) {
+                    const item = tooltipItems[0];
+                    let label = item.chart.data.labels[item.dataIndex];
+                    if (Array.isArray(label)) {
+                        return label.join(' ');
+                    } else {
+                        return label;
+                    }
+                }
+            }
+        };
+
+        // --- CHART 1: EXPANSIVITY RATIOS (Bar) ---
+        const ctxExpansivity = document.getElementById('expansivityChart').getContext('2d');
+        new Chart(ctxExpansivity, {
+            type: 'bar',
+            data: {
+                labels: ['Linear (α)', 'Area (β)', 'Volume (γ)'].map(wrapLabel),
+                datasets: [{
+                    label: 'Coefficient Ratio',
+                    data: [1, 2, 3],
+                    backgroundColor: [
+                        'rgba(99, 102, 241, 0.6)', // Indigo
+                        'rgba(168, 85, 247, 0.6)', // Purple
+                        'rgba(236, 72, 153, 0.6)'  // Pink
+                    ],
+                    borderColor: [
+                        'rgb(99, 102, 241)',
+                        'rgb(168, 85, 247)',
+                        'rgb(236, 72, 153)'
+                    ],
+                    borderWidth: 1
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: { display: false },
+                    tooltip: tooltipConfig
+                },
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        title: { display: true, text: 'Ratio Factor' }
+                    }
+                }
+            }
+        });
+
+        // --- CHART 2: ANOMALOUS EXPANSION (Line) ---
+        // Data approximation for Water density g/cm3 around 4C
+        const ctxAnomalous = document.getElementById('anomalousChart').getContext('2d');
+        new Chart(ctxAnomalous, {
+            type: 'line',
+            data: {
+                labels: ['0°C', '2°C', '4°C', '6°C', '8°C', '10°C'].map(wrapLabel),
+                datasets: [{
+                    label: 'Density of Water (g/cm³)',
+                    data: [0.99984, 0.99994, 1.00000, 0.99994, 0.99985, 0.99970],
+                    borderColor: 'rgb(249, 115, 22)', // Orange-500
+                    backgroundColor: 'rgba(249, 115, 22, 0.1)',
+                    borderWidth: 3,
+                    tension: 0.4, // Smooth curve
+                    pointBackgroundColor: 'rgb(249, 115, 22)',
+                    fill: true
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    tooltip: tooltipConfig,
+                    legend: { display: true, position: 'bottom' }
+                },
+                scales: {
+                    y: {
+                        min: 0.9996, // Zoom in to see the curve
+                        title: { display: true, text: 'Density (g/cm³)' }
+                    },
+                    x: {
+                        title: { display: true, text: 'Temperature (°C)' }
+                    }
+                }
+            }
+        });
+
+        // --- CHART 3: SPECIFIC HEAT CAPACITY (Bar Comparison) ---
+        const ctxSHC = document.getElementById('shcChart').getContext('2d');
+        new Chart(ctxSHC, {
+            type: 'bar',
+            data: {
+                labels: ['Water', 'Iron', 'Copper', 'Lead'].map(wrapLabel),
+                datasets: [{
+                    label: 'Specific Heat Capacity (J/kgK)',
+                    data: [4200, 460, 390, 130],
+                    backgroundColor: [
+                        'rgba(59, 130, 246, 0.8)', // Water (Blue)
+                        'rgba(107, 114, 128, 0.6)', // Iron (Gray)
+                        'rgba(245, 158, 11, 0.6)', // Copper (Bronze/Amber)
+                        'rgba(71, 85, 105, 0.6)'   // Lead (Dark Slate)
+                    ],
+                    borderWidth: 0
+                }]
+            },
+            options: {
+                indexAxis: 'y', // Horizontal bar chart for better readability
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: { display: false },
+                    tooltip: tooltipConfig
+                },
+                scales: {
+                    x: {
+                        title: { display: true, text: 'Energy required to heat 1kg by 1K (Joules)' }
+                    }
+                }
+            }
+        });
+
+        // --- CHART 4: HEATING CURVE (Phase Change) ---
+        // Simplified schematic representation
+        const ctxHeating = document.getElementById('heatingCurveChart').getContext('2d');
+        new Chart(ctxHeating, {
+            type: 'line',
+            data: {
+                // Arbitrary time units to show the shape
+                labels: ['-20°C (Ice)', '0°C (Start Melt)', '0°C (End Melt)', '50°C (Water)', '100°C (Start Boil)', '100°C (End Boil)', '120°C (Steam)'].map(wrapLabel),
+                datasets: [{
+                    label: 'Temperature (°C)',
+                    // Data points designed to show slopes and plateaus
+                    data: [-20, 0, 0, 50, 100, 100, 120], 
+                    borderColor: 'rgb(79, 70, 229)', // Indigo-600
+                    borderWidth: 3,
+                    pointBackgroundColor: ['#93c5fd', '#93c5fd', '#3b82f6', '#3b82f6', '#ef4444', '#ef4444', '#fca5a5'], // Color coded points (Ice, Water, Steam)
+                    pointRadius: 5,
+                    segment: {
+                        borderColor: ctx => {
+                            // Color segments based on state: Ice(Blue) -> Melt(Gray) -> Water(Blue) -> Boil(Red) -> Steam(Red)
+                            const index = ctx.p0DataIndex;
+                            if (index === 0) return '#93c5fd'; // Ice warming
+                            if (index === 1) return '#94a3b8'; // Melting (Plateau)
+                            if (index === 2) return '#3b82f6'; // Water warming
+                            if (index === 3) return '#3b82f6'; // Water warming cont.
+                            if (index === 4) return '#ef4444'; // Boiling (Plateau)
+                            return '#fca5a5'; // Steam
+                        }
+                    }
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    tooltip: tooltipConfig,
+                    legend: { display: false },
+                    annotation: {
+                        // Note: Annotation plugin not loaded, using text descriptions in HTML instead for simplicity
+                    }
+                },
+                scales: {
+                    y: {
+                        title: { display: true, text: 'Temperature (°C)' },
+                        ticks: { stepSize: 20 }
+                    },
+                    x: {
+                        title: { display: true, text: 'Heat Energy Added (Time)' }
+                    }
+                }
+            }
+        });
+
+    </script>
+    
+    <!-- NO SVG used anywhere. NO Mermaid JS used. -->
+</body>
+</html>
